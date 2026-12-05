@@ -1,0 +1,5 @@
+FlightName|LastKnownSector|TickWindow|Credibility
+MH370|Restricted Zone|6|63
+PK404|Syntax Sector (West)|9|54
+FT739|Cache Fly (East)|13|40
+GA542|Air Segment (North)|15|38

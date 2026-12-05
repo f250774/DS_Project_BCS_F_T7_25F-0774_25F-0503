@@ -1,0 +1,7 @@
+Category|Name|Motive|WindowTicks
+Hijack|Dart Jet|Political|2
+Hijack|Overflow Jet|Criminal|3
+Hijack|Dangling Jet|Unknown|2
+Cyber|Phantom Root|Radar Tempering|2
+Cyber|Leak Air|Communication Jamming|3
+Cyber|Crack Heap|Control Tower Intrusion|1
