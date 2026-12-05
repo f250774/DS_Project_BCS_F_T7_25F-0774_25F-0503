@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build MayDay-404",
+            "type": "shell",
+            "command": "clang++",
+            "args": ["-std=c++14", "-Wall", "-g", "*.cpp", "-o", "MayDay404"],
+            "options": { "cwd": "${workspaceFolder}/MayDay-404" },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Run MayDay-404",
+            "type": "shell",
+            "command": "./MayDay404",
+            "options": { "cwd": "${workspaceFolder}/MayDay-404" },
+            "dependsOn": "Build MayDay-404",
+            "group": "test",
+            "presentation": { "focus": true, "panel": "dedicated" },
+            "problemMatcher": []
+        }
+    ]
+}

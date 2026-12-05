@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug MayDay-404 (CodeLLDB)",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/MayDay-404/MayDay404",
+            "cwd": "${workspaceFolder}/MayDay-404",
+            "terminal": "integrated",
+            "preLaunchTask": "Build MayDay-404"
+        }
+    ]
+}

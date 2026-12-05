@@ -1,0 +1,15 @@
+# Visual Studio build output
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
+MayDay-404/MayDay404
+MayDay-404/MayDay404.dSYM/
+.DS_Store
